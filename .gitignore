@@ -2,7 +2,3 @@ node_modules/
 dist/
 .env
 *.md
-<<<<<<< HEAD
-
-=======
->>>>>>> ts/main
